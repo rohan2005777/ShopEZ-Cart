@@ -1,0 +1,5 @@
+{
+"name":"shopez-server",
+"scripts":{"start":"node index.js"},
+"dependencies":{"express":"^4.19.2","cors":"^2.8.5","mongoose":"^8.0.0"}
+}
